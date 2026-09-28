@@ -73,7 +73,7 @@ export const OpenRouteMap: React.FC<OpenRouteMapProps> = ({
   return (
     <View style={styles.root}>
       <iframe
-        title="PreScout operations map"
+        title="ResqMesh operations map"
         src={iframeSource}
         loading="lazy"
         style={{ ...styles.webMap, pointerEvents: 'none' }}

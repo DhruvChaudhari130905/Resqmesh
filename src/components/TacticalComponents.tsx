@@ -22,7 +22,7 @@ export interface TacticalHeaderProps {
 }
 
 export const TacticalHeader: React.FC<TacticalHeaderProps> = ({
-  title = 'PRESCOUT',
+  title = 'RESQMESH',
   subtitle,
   showBack = false,
   onBack,

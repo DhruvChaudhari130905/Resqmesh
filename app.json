@@ -1,7 +1,7 @@
 {
   "expo": {
-    "name": "PreScout",
-    "slug": "prescout",
+    "name": "ResqMesh",
+    "slug": "resqmesh",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -16,7 +16,12 @@
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.ACCESS_COARSE_LOCATION",
+        "android.permission.ACCESS_FINE_LOCATION"
+      ],
+      "package": "com.resqmesh.app"
     },
     "web": {
       "favicon": "./assets/favicon.png"
@@ -26,18 +31,23 @@
       [
         "expo-location",
         {
-          "locationWhenInUsePermission": "Allow PreScout to use your location so emergency reports include the exact incident position."
+          "locationWhenInUsePermission": "Allow ResqMesh to use your location so emergency reports include the exact incident position."
         }
       ],
       [
         "expo-image-picker",
         {
-          "photosPermission": "Allow PreScout to attach photos to emergency reports.",
-          "cameraPermission": "Allow PreScout to take photos for emergency reports.",
+          "photosPermission": "Allow ResqMesh to attach photos to emergency reports.",
+          "cameraPermission": "Allow ResqMesh to take photos for emergency reports.",
           "microphonePermission": false
         }
       ],
       "react-native-maps"
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "9b7ba007-0e08-47a5-a4e5-b41c7f573748"
+      }
+    }
   }
 }

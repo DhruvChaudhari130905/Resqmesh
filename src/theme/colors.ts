@@ -1,4 +1,4 @@
-// PreScout visual system: paper surfaces, ink text, one safety-orange accent.
+// ResqMesh visual system: paper surfaces, ink text, one safety-orange accent.
 export const Colors = {
   background: '#FAFAF7',
   surface: '#FFFFFF',
